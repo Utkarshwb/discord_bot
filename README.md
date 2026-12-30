@@ -1,4 +1,4 @@
-# Maithili Discord AI Bot — Render keepalive setup
+# Maithili Discord AI Bot 
 
 This repo runs a Discord bot and exposes a small web server so hosting providers (like Render) treat it as a web service.
 
